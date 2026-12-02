@@ -1,19 +1,64 @@
 <!doctype html>
-<html lang="es-MX"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#132e29"><meta name="description" content="Demo de gestión para academia y liga de futbol.">
-<title>Cantera · Academia y Liga</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23132e29'/%3E%3Cpath d='M9 10h22v12l-11 9-11-9z' fill='%23d1f476'/%3E%3Cpath d='m14 21 6-6 6 6' fill='none' stroke='%23132e29' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css"></head>
+<html lang="es-MX">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132e29">
+  <meta name="description" content="Demo de gestión para academia y liga de futbol.">
+  <title>Cantera · Academia y Liga</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23132e29'/%3E%3Cpath d='M9 10h22v12l-11 9-11-9z' fill='%23d1f476'/%3E%3Cpath d='m14 21 6-6 6 6' fill='none' stroke='%23132e29' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-<a class="skip" href="#app">Ir al contenido</a><div id="veil" hidden></div>
-<aside id="sidebar" aria-label="Menú principal">
-  <button class="brand" data-page="Resumen" aria-label="Cantera, ir al resumen"><span id="brand-mark"></span><span><b>CANTERA</b><small>ACADEMIA DE FUTBOL</small></span></button>
-  <nav id="nav" aria-label="Secciones"></nav>
-  <div class="side-bottom"><div><i></i><b>Modo demo</b></div><p>Cambios guardados en este navegador.</p><button class="subtle-dark" id="reset">Restablecer ejemplo</button></div>
-</aside>
-<main><header class="topbar"><div class="crumb"><button id="menu" aria-label="Abrir menú" aria-expanded="false"></button><span class="crumb-home"></span><span>Academia</span><span class="slash">/</span><strong id="crumb">Resumen</strong></div><div class="user"><span class="user-avatar">DT</span><span>Cuerpo técnico</span></div></header>
-<div id="app" tabindex="-1"></div></main>
-<dialog id="dialog" aria-labelledby="modal-title"></dialog><div id="toast" role="status" aria-live="polite"></div>
-<script src="liga.js"></script><script src="seed.js"></script><script src="ui.js"></script><script src="app.js"></script><script src="competition.js"></script><script src="start.js"></script>
-</body></html>
+  <a class="skip" href="#app">Ir al contenido</a>
+  <div id="veil" hidden></div>
+  <aside id="sidebar" aria-label="Menú principal">
+    <button class="brand" data-page="Resumen" aria-label="Cantera, ir al resumen"><span
+        id="brand-mark"></span><span><b>CANTERA</b><small>ACADEMIA DE FUTBOL</small></span></button>
+    <nav id="nav" aria-label="Secciones"></nav>
+    <div class="side-bottom">
+      <div><i></i><b>Modo demo</b></div>
+      <p>Cambios guardados en este navegador.</p><button class="subtle-dark" id="reset">Restablecer ejemplo</button>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div class="crumb"><button id="menu" aria-label="Abrir menú" aria-expanded="false"></button><span
+          class="crumb-home"></span><span>Academia</span><span class="slash">/</span><strong id="crumb">Resumen</strong>
+      </div>
+      <div class="user"><span class="user-avatar">DT</span><span>Cuerpo técnico</span></div>
+    </header>
+    <div id="app" tabindex="-1"></div>
+  </main>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="liga.js"></script>
+  <script src="seed.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+  <script src="competition.js"></script>
+  <script src="start.js"></script>
+</body>
+<footer style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+               gap:clamp(16px, 3vw, 32px); padding:32px 16px; margin-top:24px;
+               background:#132f28; color:#fff; border-top:6px solid #d7f38a;">
+
+  <img src="./img/DarkByte.png" alt="" width="112" height="112" style="display:block; object-fit:contain; background:#fff;
+              border-radius:16px; border:3px solid #d7f38a;">
+
+  <div>
+    <span style="display:block; margin-bottom:6px; color:#d7f38a;
+                 font-size:14px; font-weight:700; letter-spacing:0.14em;">
+      POTENCIADO POR
+    </span>
+    <strong style="display:block; color:#fff; font-family:system-ui,sans-serif;
+                   font-size:clamp(36px, 6vw, 72px); font-weight:900; line-height:1;">
+      DARK BYTE
+    </strong>
+  </div>
+</footer>
+
+</html>
