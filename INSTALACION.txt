@@ -1,0 +1,21 @@
+CANTERA · ACADEMIA Y LIGA | DEMO WEB
+Instalación en tu servidor
+
+1. Crea una carpeta llamada cantera dentro del directorio público de tu sitio.
+   En un hosting con cPanel suele ser public_html/cantera/.
+   En IIS para Windows puede ser C:\inetpub\wwwroot\cantera\ si tu sitio usa la ruta predeterminada.
+2. Extrae el ZIP en esa carpeta. index.html, style.css y los seis archivos .js deben quedar juntos, directamente dentro de cantera/. Esta guía es opcional para el servidor.
+3. Desde tu celular o computadora, abre https://TU-DOMINIO/cantera/index.html y sustituye TU-DOMINIO por el nombre real. En una red local también puedes probar http://IP-DEL-SERVIDOR/cantera/index.html.
+4. Si quieres abrir solo /cantera/, configura index.html como documento predeterminado. Para la URL con /index.html basta con que el servidor entregue archivos estáticos HTML, CSS y JavaScript.
+
+Qué puedes probar
+
+• En Jugadores registra el equipo, la posición, la cuota mensual y el contacto del tutor.
+• En Mensualidades registra un abono y consulta el historial. En Asistencia marca un entrenamiento por fecha.
+• En WhatsApp revisa un aviso, abre WhatsApp y confirma el envío. Si la ficha no tiene número, elige el contacto allí.
+• En Torneo ya hay 8 equipos y 24 de 28 partidos de liga con resultado. Captura los 4 restantes para definir las semifinales. En Configurar puedes generar otro calendario con tus equipos y semanas.
+
+Alcance de esta copia
+
+La primera visita carga datos ficticios. Los cambios se guardan en el navegador con el que se hacen, para la dirección del sitio. Otro celular o navegador tendrá su propia copia. Si borras los datos del sitio, restableces el ejemplo o utilizas otra dirección, los cambios anteriores pueden dejar de estar disponibles en esa vista.
+El sitio funciona con archivos estáticos y se abre directamente. El acceso depende de tu servidor. Para operar con datos compartidos entre entrenadores se necesita una base de datos y una aplicación de servidor.
