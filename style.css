@@ -10,3 +10,4 @@ dialog{border:0;border-radius:15px;box-shadow:0 24px 90px #102e2940;color:var(--
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 .metrics>.panel{margin:0}.team-edit{margin-top:12px}.btn:is(a){text-decoration:none}.btn:is(a):hover{filter:brightness(.96)}.form-grid>details>summary{cursor:pointer;font-weight:600}.dialog-top+p{margin-bottom:10px}.page-heading p:first-letter{text-transform:uppercase}
 @media(max-width:800px){#sidebar{visibility:hidden}body.menu-open #sidebar{visibility:visible}}
+#nl-badge-frame{display:none!important;}
